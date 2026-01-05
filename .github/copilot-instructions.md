@@ -35,6 +35,13 @@ Jonathan P. Jones, the principal consultant, brings a wealth of hands-on experie
 3. **About** (`/about`) - Information about the company and its team
 4. **Contact** (`/contact`) - Contact form and business information
 
+### Contact Information
+For inquiries about our services or to schedule a consultation, please reach out to us. We look forward to hearing from you.
+
+- **Email**: energyequationllc@gmail.com
+- **Phone**: (509) 438.7839
+- **Business Hours**: Monday - Friday, 9:00 AM - 5:00 PM (PST)
+
 ## Tech Stack
 - **Frontend**: HTML, HTMX, Tailwind CSS
 - **Deployment**: Static hosting (GitHub Pages, Netlify, Vercel, or similar)
@@ -55,6 +62,10 @@ Jonathan P. Jones, the principal consultant, brings a wealth of hands-on experie
 - **Clean and Modern**: Use clean lines, ample white space, and modern layout patterns that feel current without being trendy
 - **Sustainability Visual Language**: Incorporate design elements that subtly reinforce themes of energy efficiency and environmental responsibility
 - **Color Palette**: Use earth tones, greens, and blues to evoke sustainability and professionalism; avoid overly bright or playful colors
+  - **Primary Color**: #0e4d67 (Deep professional blue)
+  - **Secondary Color**: #4e912b (Sustainability green)
+  - **Dark Text**: #212529 (Near black for readability)
+  - **Accent/Highlight**: #eca731 (Warm gold for emphasis)
 - **Typography**: Choose strong, legible fonts that convey authority and technical competence
 - **Imagery**: Use high-quality images of modern construction, energy-efficient homes, and sustainable building practices
 - **Data Visualization**: Present technical information (codes, standards, compliance) in clear, digestible formats
@@ -76,7 +87,11 @@ Jonathan P. Jones, the principal consultant, brings a wealth of hands-on experie
 - **Follow mobile-first approach with responsive breakpoints (sm, md, lg, xl)**
 - Use utility classes for styling; avoid custom CSS when possible
 - Add custom styles sparingly in `client/css/customizations.css` when Tailwind utilities are insufficient
-- **Color Strategy**: Primary colors should reflect professionalism (blues, grays) with accent colors emphasizing sustainability (greens, earth tones)
+- **Color Scheme**:
+  - Primary: #0e4d67 (Deep professional blue)
+  - Secondary: #4e912b (Sustainability green)
+  - Dark Text: #212529 (Near black)
+  - Accent/Highlight: #eca731 (Warm gold)
 - **Spacing & Layout**: Use generous spacing to create an uncluttered, premium feel appropriate for professional services
 - **Contrast**: Ensure strong contrast for readability and professional appearance
 
@@ -92,9 +107,13 @@ css/                    - Stylesheets
   customizations.css   - Custom styles
 js/                     - JavaScript files
 images/                 - Image assets
+.assets/                - Company assets (internal resource - copy to images/ when building)
+  JonProfile.jpg       - Founder's profile picture
+  EELLC Logo.png       - Company logo
 tailwind.config.js      - Tailwind configuration
-documents/              - Planning documents (business-purpose.md, sitemap.md)
 ```
+
+**Note**: Files in `.assets/` are internal resources and should be copied to the `images/` folder when building the site.
 
 ## Content Guidelines
 ### Tone & Voice
