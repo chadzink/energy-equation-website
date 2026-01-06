@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Energy Equation LLC</title>
+  <meta name="description" content="Learn about Energy Equation LLC and our founder Jonathan P. Jones. Expert energy code compliance consulting in Washington State.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0e4d67',
+            secondary: '#4e912b',
+            darkText: '#212529',
+            accent: '#eca731',
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/htmx.org@1.9.10"></script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    h1, h2, h3, h4, h5, h6 { font-family: 'Montserrat', sans-serif; }
+  </style>
+</head>
+<body class="bg-gray-50 text-darkText">
+  <!-- Navigation -->
+  <div hx-get="./components/navbar.html" hx-trigger="load" hx-swap="outerHTML"></div>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-br from-primary to-blue-900 text-white py-16 md:py-24">
+    <div class="container mx-auto px-4">
+      <div class="max-w-4xl mx-auto text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-6">About Energy Equation LLC</h1>
+        <p class="text-xl md:text-2xl text-blue-100">Expertise, practicality, and sustainability in every project</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vision & Mission -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="max-w-4xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
+          <!-- Vision -->
+          <div>
+            <div class="flex items-center mb-4">
+              <div class="w-12 h-12 bg-accent rounded-lg flex items-center justify-center mr-4">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                </svg>
+              </div>
+              <h2 class="text-3xl font-bold text-primary">Our Vision</h2>
+            </div>
+            <p class="text-lg text-gray-700 leading-relaxed">
+              To be the leading consultancy for residential energy code compliance in the Pacific Northwest, 
+              known for our technical expertise, practical solutions, and commitment to sustainable building practices.
+            </p>
+          </div>
+
+          <!-- Mission -->
+          <div>
+            <div class="flex items-center mb-4">
+              <div class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center mr-4">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                </svg>
+              </div>
+              <h2 class="text-3xl font-bold text-primary">Our Mission</h2>
+            </div>
+            <p class="text-lg text-gray-700 leading-relaxed">
+              We bridge the gap between complex energy regulations and practical, on-the-ground construction. 
+              We are committed to helping our clients build projects that are models of efficiency and sustainability, 
+              believing that smart, energy-conscious design is the foundation of responsible building.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Founder Section -->
+  <section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-primary">Meet Our Founder</h2>
+        
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 p-8 md:p-12">
+            <!-- Profile Image -->
+            <div class="md:col-span-1">
+              <img src="./images/JonProfile.jpg" alt="Jonathan P. Jones - Founder" class="w-full rounded-lg shadow-md">
+            </div>
+            
+            <!-- Bio Content -->
+            <div class="md:col-span-2">
+              <h3 class="text-2xl md:text-3xl font-bold text-darkText mb-2">Jonathan P. Jones</h3>
+              <p class="text-xl text-primary mb-6 font-semibold">Principal Consultant</p>
+              
+              <p class="text-lg text-gray-700 mb-4 leading-relaxed">
+                Jonathan P. Jones brings a wealth of hands-on experience in building science, energy code development, 
+                and construction management to Energy Equation LLC. With a deep understanding of the unique challenges 
+                faced by construction professionals in the Pacific Northwest, Jonathan provides insights that are both 
+                technically sound and economically viable.
+              </p>
+              
+              <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+                His expertise spans from intimate knowledge of Washington State's evolving energy codes to practical 
+                experience in real-world construction environments. This combination allows him to offer solutions that 
+                don't just meet regulatory requirements but enhance the overall quality and efficiency of residential projects.
+              </p>
+
+              <div class="bg-gray-50 border-l-4 border-secondary p-4">
+                <p class="text-gray-700 italic">
+                  "I believe the best solutions come from understanding both the regulations and the realities of 
+                  construction. My goal is to help builders create homes that exceed expectations while navigating 
+                  the complexities of energy compliance with confidence."
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Values -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-primary">Our Core Values</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Expertise -->
+          <div class="bg-gradient-to-br from-primary to-blue-800 text-white p-8 rounded-lg shadow-md">
+            <div class="flex items-center mb-4">
+              <div class="w-12 h-12 bg-white bg-opacity-20 rounded-lg flex items-center justify-center mr-4">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                </svg>
+              </div>
+              <h3 class="text-2xl font-bold">Expertise</h3>
+            </div>
+            <p class="text-blue-100">
+              We stay at the forefront of energy code developments to provide the most accurate and relevant advice. 
+              Continuous learning and staying current with regulatory changes is central to our practice.
+            </p>
+          </div>
+
+          <!-- Practicality -->
+          <div class="bg-gradient-to-br from-secondary to-green-700 text-white p-8 rounded-lg shadow-md">
+            <div class="flex items-center mb-4">
+              <div class="w-12 h-12 bg-white bg-opacity-20 rounded-lg flex items-center justify-center mr-4">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                </svg>
+              </div>
+              <h3 class="text-2xl font-bold">Practicality</h3>
+            </div>
+            <p class="text-green-100">
+              Our solutions are grounded in real-world construction practices. We understand the challenges you face 
+              and provide recommendations that work in practice, not just on paper.
+            </p>
+          </div>
+
+          <!-- Sustainability -->
+          <div class="bg-gradient-to-br from-accent to-yellow-600 text-white p-8 rounded-lg shadow-md">
+            <div class="flex items-center mb-4">
+              <div class="w-12 h-12 bg-white bg-opacity-20 rounded-lg flex items-center justify-center mr-4">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+              </div>
+              <h3 class="text-2xl font-bold">Sustainability</h3>
+            </div>
+            <p class="text-yellow-100">
+              We are committed to promoting energy-efficient building practices that benefit both our clients and 
+              the environment. Better buildings create a better future for everyone.
+            </p>
+          </div>
+
+          <!-- Integrity -->
+          <div class="bg-gradient-to-br from-gray-700 to-gray-900 text-white p-8 rounded-lg shadow-md">
+            <div class="flex items-center mb-4">
+              <div class="w-12 h-12 bg-white bg-opacity-20 rounded-lg flex items-center justify-center mr-4">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                </svg>
+              </div>
+              <h3 class="text-2xl font-bold">Integrity</h3>
+            </div>
+            <p class="text-gray-300">
+              We operate with transparency and honesty in all our dealings. Your trust is paramount, and we earn 
+              it through consistent, ethical, and straightforward service.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="max-w-4xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-primary">Why Work With Us</h2>
+        
+        <div class="bg-white p-8 md:p-12 rounded-xl shadow-lg">
+          <div class="space-y-6">
+            <div class="flex items-start">
+              <svg class="w-6 h-6 text-secondary mr-4 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+              <div>
+                <h3 class="text-xl font-bold mb-2 text-darkText">Deep Specialization in Washington State Codes</h3>
+                <p class="text-gray-700">Our focused expertise in Washington's specific energy codes means you get advice tailored to your exact regulatory environment.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start">
+              <svg class="w-6 h-6 text-secondary mr-4 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+              <div>
+                <h3 class="text-xl font-bold mb-2 text-darkText">Practical Construction Experience</h3>
+                <p class="text-gray-700">We understand the realities of construction projects and provide solutions that are both compliant and buildable.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start">
+              <svg class="w-6 h-6 text-secondary mr-4 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+              <div>
+                <h3 class="text-xl font-bold mb-2 text-darkText">Personalized Service</h3>
+                <p class="text-gray-700">Every project is unique. We provide tailored advice specific to your situation, ensuring the most relevant and actionable recommendations.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start">
+              <svg class="w-6 h-6 text-secondary mr-4 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+              <div>
+                <h3 class="text-xl font-bold mb-2 text-darkText">Commitment to Excellence</h3>
+                <p class="text-gray-700">We don't just help you meet minimum requirements—we help you build better, more efficient, and more valuable homes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-16 bg-gradient-to-br from-primary to-blue-900 text-white">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Work Together?</h2>
+      <p class="text-xl mb-8 max-w-2xl mx-auto">
+        Let's discuss how Energy Equation LLC can help your next project succeed.
+      </p>
+      <a href="./contact.html" class="inline-block bg-accent text-darkText px-8 py-4 rounded-lg font-semibold text-lg hover:bg-opacity-90 transition-all duration-200 shadow-lg">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div hx-get="./components/footer.html" hx-trigger="load" hx-swap="outerHTML"></div>
+
+  <!-- Mobile Menu Toggle Script -->
+  <script src="./js/main.js"></script>
+</body>
+</html>

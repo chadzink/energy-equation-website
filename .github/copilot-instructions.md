@@ -164,3 +164,8 @@ tailwind.config.js      - Tailwind configuration
 - Uses Google App Engine
 - Configuration in app.yaml
 - Build using Docker when needed
+
+## To run on local system
+- Use a simple HTTP server to serve the static files
+```
+python3 -m http.server 8000
