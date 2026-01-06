@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Energy Equation LLC - Expert guidance for Washington State Residential Energy Code compliance. Navigate energy regulations with confidence.">
+  <title>Energy Equation LLC - Navigate Energy Regulations with Confidence</title>
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="stylesheet" href="./css/customizations.css">
+  
+  <!-- HTMX -->
+  <script src="https://unpkg.com/htmx.org@1.9.10"></script>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <div hx-get="./components/navbar.html" hx-trigger="load" hx-target="this" hx-swap="outerHTML"></div>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-8 mx-auto text-center">
+          <h1>Navigate Energy Regulations with Confidence</h1>
+          <p class="lead">Expert plan reviews and permit assistance for Washington State Residential Energy Code compliance. We simplify the complex, so you can focus on building quality homes.</p>
+          <div class="mt-4">
+            <a href="./service.html" class="btn btn-primary btn-lg me-3">Our Services</a>
+            <a href="./contact.html" class="btn btn-outline-light btn-lg">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value Proposition Section -->
+  <section class="py-5 bg-light-custom">
+    <div class="container">
+      <div class="section-title">
+        <h2>Why Choose Energy Equation LLC?</h2>
+        <div class="divider"></div>
+        <p>We bridge the gap between complex energy regulations and practical construction, ensuring your projects meet Washington's rigorous standards.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="feature-box">
+            <div class="icon-box mx-auto">
+              <i class="bi bi-clipboard-check"></i>
+            </div>
+            <h4>Expert Guidance</h4>
+            <p>Deep specialization in Washington State's energy codes combined with practical construction experience.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-box">
+            <div class="icon-box mx-auto" style="background-color: #4e912b;">
+              <i class="bi bi-lightning-charge"></i>
+            </div>
+            <h4>Efficient Compliance</h4>
+            <p>Streamlined processes that save time and avoid costly delays in your project timeline.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-box">
+            <div class="icon-box mx-auto" style="background-color: #eca731;">
+              <i class="bi bi-shield-check"></i>
+            </div>
+            <h4>Proven Results</h4>
+            <p>Personalized service tailored to your unique project needs with actionable, practical advice.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Overview Section -->
+  <section class="py-5">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Services</h2>
+        <div class="divider"></div>
+        <p>Comprehensive support for Washington State Residential Energy Code compliance</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="card service-card h-100">
+            <div class="card-body p-4">
+              <div class="service-icon">
+                <i class="bi bi-file-earmark-text"></i>
+              </div>
+              <h3 class="card-title">Plan Reviews</h3>
+              <p class="card-text">Thorough review of your construction plans to ensure complete compliance with WSEC-R requirements. We identify potential issues early, saving you time and money.</p>
+              <ul class="check-list">
+                <li>Detailed code compliance analysis</li>
+                <li>Clear, actionable recommendations</li>
+                <li>Documentation for permit applications</li>
+              </ul>
+              <a href="./service.html" class="btn btn-outline-primary mt-3">Learn More</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card service-card h-100">
+            <div class="card-body p-4">
+              <div class="service-icon">
+                <i class="bi bi-clipboard-check"></i>
+              </div>
+              <h3 class="card-title">Permit Application Assistance</h3>
+              <p class="card-text">Expert support throughout the permit application process to ensure a smooth path to approval and avoid common pitfalls that cause delays.</p>
+              <ul class="check-list">
+                <li>Application preparation and review</li>
+                <li>Response to reviewer questions</li>
+                <li>Code interpretation guidance</li>
+              </ul>
+              <a href="./service.html" class="btn btn-outline-primary mt-3">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission Statement -->
+  <section class="py-5 bg-primary text-white">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-10 mx-auto text-center">
+          <h2 class="text-white mb-4">Our Mission</h2>
+          <div class="divider" style="background-color: #eca731;"></div>
+          <p class="lead">We bridge the gap between complex energy regulations and practical, on-the-ground construction. We are committed to helping our clients build projects that are not only compliant with Washington's rigorous energy codes but are also models of efficiency and sustainability.</p>
+          <p class="mt-3">We believe that smart, energy-conscious design is the foundation of responsible building.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Target Audience Section -->
+  <section class="py-5">
+    <div class="container">
+      <div class="section-title">
+        <h2>Who We Serve</h2>
+        <div class="divider"></div>
+        <p>Specialized support for construction professionals in Washington State</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-4">
+            <i class="bi bi-building service-icon"></i>
+            <h4>Builders & Contractors</h4>
+            <p>Small to medium-sized construction firms looking to streamline energy code compliance and avoid permit delays.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-4">
+            <i class="bi bi-pencil-square service-icon"></i>
+            <h4>Architects & Designers</h4>
+            <p>Design professionals seeking expert review of energy code compliance before permit submission.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-4">
+            <i class="bi bi-briefcase service-icon"></i>
+            <h4>Developers</h4>
+            <p>Real estate developers managing multiple residential projects who need reliable compliance support.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          <h2 class="mb-4">Ready to Ensure Your Project's Compliance?</h2>
+          <p class="lead mb-4">Let's discuss how we can help your project meet Washington State's energy code requirements efficiently and effectively.</p>
+          <a href="./contact.html" class="btn btn-light btn-lg me-3">Contact Us Today</a>
+          <a href="./about.html" class="btn btn-outline-light btn-lg">Learn More About Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div hx-get="./components/footer.html" hx-trigger="load" hx-target="this" hx-swap="outerHTML"></div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

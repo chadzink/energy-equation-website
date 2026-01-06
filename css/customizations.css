@@ -1,0 +1,201 @@
+/* Additional Bootstrap Customizations and Theme Overrides */
+
+/* Bootstrap Theme Color Overrides */
+.bg-primary {
+  background-color: #0e4d67 !important;
+}
+
+.bg-secondary {
+  background-color: #4e912b !important;
+}
+
+.text-primary {
+  color: #0e4d67 !important;
+}
+
+.text-secondary {
+  color: #4e912b !important;
+}
+
+.border-primary {
+  border-color: #0e4d67 !important;
+}
+
+.border-secondary {
+  border-color: #4e912b !important;
+}
+
+/* Icon Styling */
+.icon-box {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #0e4d67;
+  color: white;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+/* Feature Boxes */
+.feature-box {
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.feature-box:hover {
+  background-color: #f8f9fa;
+}
+
+.feature-box h4 {
+  color: #0e4d67;
+  margin-top: 1rem;
+}
+
+/* Value Proposition */
+.value-card {
+  background: white;
+  padding: 2rem;
+  border-left: 4px solid #4e912b;
+  margin-bottom: 1.5rem;
+}
+
+/* Testimonial Styling */
+.testimonial {
+  background-color: #f8f9fa;
+  padding: 2rem;
+  border-radius: 8px;
+  border-left: 4px solid #eca731;
+}
+
+/* CTA Sections */
+.cta-section {
+  background: linear-gradient(135deg, #0e4d67, #0a3a4d);
+  color: white;
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.cta-section h2 {
+  color: white;
+}
+
+/* Service Cards */
+.service-card {
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+.service-icon {
+  font-size: 3rem;
+  color: #4e912b;
+  margin-bottom: 1.5rem;
+}
+
+/* Team Member Cards */
+.team-member {
+  text-align: center;
+}
+
+.team-member img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  border: 4px solid #0e4d67;
+}
+
+/* Contact Info */
+.contact-info-item {
+  display: flex;
+  align-items: start;
+  margin-bottom: 1.5rem;
+}
+
+.contact-info-item i {
+  color: #4e912b;
+  font-size: 1.5rem;
+  margin-right: 1rem;
+  min-width: 30px;
+}
+
+/* Divider */
+.divider {
+  height: 3px;
+  width: 60px;
+  background-color: #eca731;
+  margin: 1rem auto;
+}
+
+/* Badge Styling */
+.badge-custom {
+  background-color: #eca731;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* List Styling */
+.check-list {
+  list-style: none;
+  padding: 0;
+}
+
+.check-list li {
+  padding: 0.5rem 0;
+  padding-left: 2rem;
+  position: relative;
+}
+
+.check-list li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #4e912b;
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+/* Stat Box */
+.stat-box {
+  text-align: center;
+  padding: 2rem;
+}
+
+.stat-box h3 {
+  font-size: 3rem;
+  color: #eca731;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.stat-box p {
+  color: #6c757d;
+  margin: 0;
+}
+
+/* Mobile Optimizations */
+@media (max-width: 576px) {
+  .team-member img {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .stat-box h3 {
+    font-size: 2rem;
+  }
+  
+  .cta-section {
+    padding: 3rem 0;
+  }
+}
