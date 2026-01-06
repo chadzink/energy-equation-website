@@ -1,7 +1,7 @@
 # GitHub Copilot Instructions
 
 ## Project Overview
-This is a business website for "Energy Equation LLC", built as a static frontend site using HTMX and Tailwind CSS for interactivity and styling. The site promotes the business and helps new customers understand the services offered by the business for residential energy codes for the construction industry.
+This is a business website for "Energy Equation LLC", built as a static frontend site using HTMX and Bootstrap CSS for interactivity and styling. The site promotes the business and helps new customers understand the services offered by the business for residential energy codes for the construction industry.
 
 ### Mission
 Our mission is to bridge the gap between complex energy regulations and practical, on-the-ground construction. We are committed to helping our clients build projects that are not only compliant with Washington's rigorous energy codes but are also models of efficiency and sustainability. We believe that smart, energy-conscious design is the foundation of responsible building.
@@ -35,8 +35,15 @@ Jonathan P. Jones, the principal consultant, brings a wealth of hands-on experie
 3. **About** (`/about`) - Information about the company and its team
 4. **Contact** (`/contact`) - Contact form and business information
 
+### Contact Information
+For inquiries about our services or to schedule a consultation, please reach out to us. We look forward to hearing from you.
+
+- **Email**: energyequationllc@gmail.com
+- **Phone**: (509) 438.7839
+- **Business Hours**: Monday - Friday, 9:00 AM - 5:00 PM (PST)
+
 ## Tech Stack
-- **Frontend**: HTML, HTMX, Tailwind CSS
+- **Frontend**: HTML, HTMX, Bootstrap 5
 - **Deployment**: Static hosting (GitHub Pages, Netlify, Vercel, or similar)
 
 ## Code Style & Conventions
@@ -45,16 +52,22 @@ Jonathan P. Jones, the principal consultant, brings a wealth of hands-on experie
 - Use semantic HTML5 elements
 - Keep markup clean and well-structured
 - Create reusable components in separate files
-- Use Tailwind CSS utility classes for styling
+- Use Bootstrap utility classes and components for styling
 - **Design mobile-first and ensure full responsiveness across all devices**
 - Leverage HTMX attributes for dynamic behavior
 - Follow accessibility best practices (ARIA labels, semantic structure)
+- Utilize Bootstrap's grid system (container, row, col-*) for layouts
+- **Always use relative paths** for all links and resources (e.g., `./index.html`, `./images/logo.png`, `./components/navbar.html`)
 
 ### Design Principles
 - **Professional Construction Aesthetic**: Design should convey trust, expertise, and reliability appropriate for the construction industry
 - **Clean and Modern**: Use clean lines, ample white space, and modern layout patterns that feel current without being trendy
 - **Sustainability Visual Language**: Incorporate design elements that subtly reinforce themes of energy efficiency and environmental responsibility
 - **Color Palette**: Use earth tones, greens, and blues to evoke sustainability and professionalism; avoid overly bright or playful colors
+  - **Primary Color**: #0e4d67 (Deep professional blue)
+  - **Secondary Color**: #4e912b (Sustainability green)
+  - **Dark Text**: #212529 (Near black for readability)
+  - **Accent/Highlight**: #eca731 (Warm gold for emphasis)
 - **Typography**: Choose strong, legible fonts that convey authority and technical competence
 - **Imagery**: Use high-quality images of modern construction, energy-efficient homes, and sustainable building practices
 - **Data Visualization**: Present technical information (codes, standards, compliance) in clear, digestible formats
@@ -71,13 +84,18 @@ Jonathan P. Jones, the principal consultant, brings a wealth of hands-on experie
   - Show loading states and success/error messages
 
 ### CSS
-- Use Tailwind CSS as the primary framework
-- Configure Tailwind in `tailwind.config.js`
-- **Follow mobile-first approach with responsive breakpoints (sm, md, lg, xl)**
-- Use utility classes for styling; avoid custom CSS when possible
-- Add custom styles sparingly in `client/css/customizations.css` when Tailwind utilities are insufficient
-- **Color Strategy**: Primary colors should reflect professionalism (blues, grays) with accent colors emphasizing sustainability (greens, earth tones)
-- **Spacing & Layout**: Use generous spacing to create an uncluttered, premium feel appropriate for professional services
+- Use Bootstrap 5 as the primary framework
+- Include Bootstrap CSS and JS via CDN or local files
+- **Follow mobile-first approach with responsive breakpoints (sm, md, lg, xl, xxl)**
+- Use Bootstrap utility classes and components; avoid custom CSS when possible
+- Customize Bootstrap variables or add custom styles in `css/customizations.css` when needed
+- **Color Scheme** (customize Bootstrap theme colors):
+  - Primary: #0e4d67 (Deep professional blue)
+  - Secondary: #4e912b (Sustainability green)
+  - Dark: #212529 (Near black text)
+  - Warning/Accent: #eca731 (Warm gold for emphasis)
+- **Spacing & Layout**: Use Bootstrap spacing utilities (m-*, p-*, g-*) to create an uncluttered, premium feel
+- **Components**: Leverage Bootstrap components (navbar, cards, buttons, forms, etc.) for consistent design
 - **Contrast**: Ensure strong contrast for readability and professional appearance
 
 ## Project Structure
@@ -88,13 +106,16 @@ about.html              - About page
 contact.html            - Contact page
 components/             - Reusable HTML components (navbar, footer, etc.)
 css/                    - Stylesheets
-  styles.css           - Main stylesheet (Tailwind output)
-  customizations.css   - Custom styles
+  styles.css           - Main stylesheet (Bootstrap + custom)
+  customizations.css   - Custom styles and Bootstrap overrides
 js/                     - JavaScript files
 images/                 - Image assets
-tailwind.config.js      - Tailwind configuration
-documents/              - Planning documents (business-purpose.md, sitemap.md)
+.assets/                - Company assets (internal resource - copy to images/ when building)
+  JonProfile.jpg       - Founder's profile picture
+  EELLC Logo.png       - Company logo
 ```
+
+**Note**: Files in `.assets/` are internal resources and should be copied to the `images/` folder when building the site.
 
 ## Content Guidelines
 ### Tone & Voice
@@ -145,3 +166,8 @@ documents/              - Planning documents (business-purpose.md, sitemap.md)
 - Uses Google App Engine
 - Configuration in app.yaml
 - Build using Docker when needed
+
+## To run on local system
+- Use a simple HTTP server to serve the static files
+```
+python3 -m http.server 8000
